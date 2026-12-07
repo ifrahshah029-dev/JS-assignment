@@ -1,0 +1,17 @@
+.hero{
+display: flex;
+align-items: center;
+background-color: rgb(250, 238, 246);
+justify-content: center;
+}
+
+.places1{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+align-items: center;
+gap: 15px;
+}
+
+
+
